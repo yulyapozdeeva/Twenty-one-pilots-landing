@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- говорит браузеру: "Это HTML5" -->
+<html lang="en">
+    <!-- корневой тег, в нём всё содержимое -->
+    <head>
+        <!-- служебная часть: настройки, стили, заголовок -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Site</title>
+        <!-- ПОДКЛЮЧАЕМ CSS -->
+        <link rel="stylesheet" href="./css/style.css" />
+        <!-- ПОДКЛЮЧАЕМ ШРИФТ -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet"
+        />
+    </head>
+    <body>
+        <!-- видимая часть страницы -->
+        <!-- здесь всё, что видит пользователь -->
+        <header>
+            <div class="content">
+                <img
+                    src="/assets/img/header.png"
+                    alt="Группа"
+                    class="bg-image-header"
+                />
+                <p class="tickets-info">
+                    По текущей цене осталось
+                    <span class="highlight">47 билетов</span>
+                </p>
+
+                <div class="group-block">
+                    <h1 class="group-name">Twenty<br />One Pilots</h1>
+                    <p class="group-description">Летний концерт в России</p>
+                </div>
+
+                <div class="buy-block">
+                    <button class="buy-button">Купить билет</button>
+                    <p class="price">от 3 500 ₽</p>
+                </div>
+
+                <div class="info-block">
+                    <div class="info-item">
+                        <img src="/assets/svg/location-point.svg" />
+                        <p class="info-text">
+                            Санкт-Петербург<br />Газпром Арена
+                        </p>
+                    </div>
+
+                    <div class="info-item">
+                        <img src="/assets/svg/calendar.svg" />
+                        <p class="info-text">25 июля 2026<br />20:00</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <footer></footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
