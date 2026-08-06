@@ -1,0 +1,22 @@
+* {
+    margin: 0; // убираем отступы у ВСЕХ элементов
+    padding: 0; // убираем внутренние отступы у ВСЕХ элементов
+    box-sizing: border-box; // чтобы padding и border не увеличивали ширину
+}
+
+@mixin figma-smoothing {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+body {
+    @include figma-smoothing;
+}
+
+.content {
+    position: relative;
+    max-width: 1832px;
+    padding: 44px 44px;
+    margin: 0 auto;
+}
