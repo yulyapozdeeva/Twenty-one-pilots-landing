@@ -33,20 +33,20 @@
     display: flex;
     flex-direction: column;
     margin-bottom: 60px;
-  }
 
-  &__group-name {
-    font: fonts.$h1;
-    color: colors.$gray-text;
-    margin-bottom: 16px;
-    text-transform: uppercase;
-    display: flex;
-    flex-direction: column;
-  }
+    &-name {
+      font: fonts.$h1;
+      color: colors.$gray-text;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      display: flex;
+      flex-direction: column;
+    }
 
-  &__group-description {
-    font: fonts.$text-24-regular;
-    color: colors.$gray-dark;
+    &-description {
+      font: fonts.$text-24-regular;
+      color: colors.$gray-dark;
+    }
   }
 
   &__buy {
@@ -55,20 +55,20 @@
     flex-wrap: wrap;
     gap: 20px;
     margin-bottom: 60px;
-  }
 
-  &__buy-button {
-    padding: 40px;
-    background-color: colors.$red-primary;
-    color: colors.$white;
-    border-radius: 200px;
-    font: fonts.$text-24-semi-bold;
-    border: none;
-    min-width: 272px;
+    &-button {
+      padding: 40px;
+      background-color: colors.$red-primary;
+      color: colors.$white;
+      border-radius: 200px;
+      font: fonts.$text-24-semi-bold;
+      border: none;
+      min-width: 272px;
 
-    &:hover {
-      background-color: colors.$red-hover;
-      cursor: pointer;
+      &:hover {
+        background-color: colors.$red-hover;
+        cursor: pointer;
+      }
     }
   }
 
@@ -77,23 +77,23 @@
     color: colors.$gray-dark;
   }
 
-  &__info-item {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-  }
-
-  &__info-text {
-    font: fonts.$text-24-regular;
-    color: colors.$gray-dark;
-    display: flex;
-    flex-direction: column;
-  }
-
   &__info {
     display: flex;
     align-items: center;
     gap: 40px;
     flex-wrap: wrap;
+
+    &-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    &-text {
+      font: fonts.$text-24-regular;
+      color: colors.$gray-dark;
+      display: flex;
+      flex-direction: column;
+    }
   }
 }
