@@ -1,5 +1,6 @@
 @use "./colors";
 @use "./fonts";
+@use "./mixins";
 
 .header {
   width: 100%;
@@ -19,7 +20,7 @@
   }
 
   &__highlight {
-    color: colors.$red-primary;
+    @include mixins.highlight;
   }
 
   &__tickets-info {
