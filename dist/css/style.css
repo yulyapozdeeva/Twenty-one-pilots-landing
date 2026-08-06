@@ -55,6 +55,7 @@
   font: 600 24px/32px "Inter", sans-serif;
   border: none;
   min-width: 272px;
+  outline: none;
 }
 .header__buy-button:hover {
   background-color: #f73a19;

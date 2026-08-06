@@ -64,6 +64,7 @@
       font: fonts.$text-24-semi-bold;
       border: none;
       min-width: 272px;
+      outline: none;
 
       &:hover {
         background-color: colors.$red-hover;
