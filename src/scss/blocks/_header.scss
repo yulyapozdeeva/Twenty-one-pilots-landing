@@ -1,6 +1,6 @@
-@use "./colors";
-@use "./fonts";
-@use "./mixins";
+@use "../common/colors";
+@use "../common/fonts";
+@use "../common/mixins";
 
 .header {
   width: 100%;
