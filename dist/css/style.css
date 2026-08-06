@@ -33,6 +33,8 @@
   color: #252525;
   margin-bottom: 16px;
   text-transform: uppercase;
+  display: flex;
+  flex-direction: column;
 }
 .header__group-description {
   font: 400 24px/32px "Inter", sans-serif;
@@ -70,6 +72,8 @@
 .header__info-text {
   font: 400 24px/32px "Inter", sans-serif;
   color: #767676;
+  display: flex;
+  flex-direction: column;
 }
 .header__info {
   display: flex;
