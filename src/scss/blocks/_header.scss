@@ -1,0 +1,100 @@
+@use "../common/colors";
+@use "../common/fonts";
+@use "../common/mixins";
+
+.header {
+  width: 100%;
+  background: colors.$white;
+  position: relative;
+  overflow: hidden;
+  min-height: 980px;
+
+  &__bg-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+  }
+
+  &__highlight {
+    @include mixins.highlight;
+  }
+
+  &__tickets-info {
+    font: fonts.$text-16-italic;
+    color: colors.$gray-dark;
+    margin-bottom: 160px;
+  }
+
+  &__group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 60px;
+
+    &-name {
+      font: fonts.$h1;
+      color: colors.$gray-text;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      display: flex;
+      flex-direction: column;
+    }
+
+    &-description {
+      font: fonts.$text-24-regular;
+      color: colors.$gray-dark;
+    }
+  }
+
+  &__buy {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 60px;
+
+    &-button {
+      padding: 40px;
+      background-color: colors.$red-primary;
+      color: colors.$white;
+      border-radius: 200px;
+      font: fonts.$text-24-semi-bold;
+      border: none;
+      min-width: 272px;
+      outline: none;
+
+      &:hover {
+        background-color: colors.$red-hover;
+        cursor: pointer;
+      }
+    }
+  }
+
+  &__price {
+    font: fonts.$text-20;
+    color: colors.$gray-dark;
+  }
+
+  &__info {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+
+    &-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    &-text {
+      font: fonts.$text-24-regular;
+      color: colors.$gray-dark;
+      display: flex;
+      flex-direction: column;
+    }
+  }
+}
