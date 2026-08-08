@@ -1,4 +1,6 @@
 @use "./colors";
+@use "./breakpoints";
+@use "./fonts";
 
 @mixin figma-smoothing {
   -webkit-font-smoothing: antialiased;
