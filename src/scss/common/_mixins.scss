@@ -11,3 +11,90 @@
 @mixin highlight {
   color: colors.$red-primary;
 }
+
+@mixin media-below($breakpoint) {
+  @if map-has-key(breakpoints.$breakpoints, $breakpoint) {
+    @media (max-width: map-get(breakpoints.$breakpoints, $breakpoint)) {
+      @content;
+    }
+  }
+}
+
+@mixin h1 {
+  font: fonts.$h1;
+  @include media-below("tablet") {
+    font-size: 80px;
+    line-height: 66px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 58px;
+    line-height: 48px;
+  }
+}
+
+@mixin h2 {
+  font: fonts.$h2;
+  @include media-below("tablet") {
+    font-size: 52px;
+    line-height: 52px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 38px;
+    line-height: 38px;
+  }
+}
+
+@mixin h3 {
+  font: fonts.$h3;
+  @include media-below("tablet") {
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 28px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-24-semi-bold {
+   font: fonts.$text-24-semi-bold;
+  @include media-below("tablet") {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-24-regular {
+   font: fonts.$text-24-regular;
+  @include media-below("tablet") {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-20 {
+   font: fonts.$text-20;
+  @include media-below("tablet") {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@mixin text-16-light {
+   font: fonts.$text-16-light;
+  @include media-below("tablet") {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+
+@mixin text-16-italic {
+   font: fonts.$text-16-italic;
+  @include media-below("tablet") {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
