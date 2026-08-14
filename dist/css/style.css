@@ -77,42 +77,6 @@
 .header__highlight {
   color: #ff5a3c;
 }
-.header__tickets-info {
-  color: #767676;
-  margin-bottom: 160px;
-  font: italic 300 16px/24px "Inter", sans-serif;
-}
-@media (max-width: 1023px) {
-  .header__tickets-info {
-    font-size: 14px;
-    line-height: 22px;
-  }
-}
-@media (max-width: 1819px) {
-  .header__tickets-info {
-    margin-bottom: 164px;
-  }
-}
-@media (max-width: 1647px) {
-  .header__tickets-info {
-    margin-bottom: 84px;
-  }
-}
-@media (max-width: 1399px) {
-  .header__tickets-info {
-    margin-bottom: 64px;
-  }
-}
-@media (max-width: 1199px) {
-  .header__tickets-info {
-    margin-bottom: 72px;
-  }
-}
-@media (max-width: 1023px) {
-  .header__tickets-info {
-    margin-bottom: 40px;
-  }
-}
 .header__group {
   display: flex;
   flex-direction: column;
@@ -327,5 +291,42 @@ body {
 @media (max-width: 767px) {
   .content {
     padding: 24px 12px;
+  }
+}
+
+.meta-text {
+  color: #767676;
+  margin-bottom: 160px;
+  font: italic 300 16px/24px "Inter", sans-serif;
+}
+@media (max-width: 1023px) {
+  .meta-text {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+@media (max-width: 1819px) {
+  .meta-text {
+    margin-bottom: 164px;
+  }
+}
+@media (max-width: 1647px) {
+  .meta-text {
+    margin-bottom: 84px;
+  }
+}
+@media (max-width: 1399px) {
+  .meta-text {
+    margin-bottom: 64px;
+  }
+}
+@media (max-width: 1199px) {
+  .meta-text {
+    margin-bottom: 72px;
+  }
+}
+@media (max-width: 1023px) {
+  .meta-text {
+    margin-bottom: 40px;
   }
 }/*# sourceMappingURL=style.css.map */

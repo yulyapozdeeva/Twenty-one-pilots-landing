@@ -25,12 +25,6 @@
     @include mixins.highlight;
   }
 
-  &__tickets-info {
-    color: colors.$gray-dark;
-    margin-bottom: 160px;
-    @include mixins.text-16-italic;
-    @include mixins.header-tickets-info;
-  }
 
   &__group {
     display: flex;
