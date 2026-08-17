@@ -22,6 +22,45 @@
   }
 }
 
+@mixin meta-text-spacing {
+  @include media-below("desktop-large") {
+    margin-bottom: 116px;
+  }
+
+  @include media-below("desktop-normal") {
+    margin-bottom: 84px;
+  }
+
+  @include media-below("desktop-medium") {
+    margin-bottom: 64px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 72px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 52px;
+  }
+}
+
+@mixin buy-button {
+  @include media-below("desktop-normal") {
+    padding: 32px;
+    min-width: 232px;
+  }
+
+  @include media-below("desktop-small") {
+    padding: 24px;
+    min-width: 212px;
+  }
+
+  @include media-below("tablet") {
+    padding: 16px;
+    min-width: 180px;
+  }
+}
+
 // TYPOGRAPHY
 
 @mixin h1 {
@@ -155,7 +194,7 @@
   }
 
   @include media-below("mobile") {
-    min-height: 796px;
+    min-height: auto;
   }
 }
 
@@ -212,22 +251,6 @@
   }
 }
 
-@mixin header-buy-button {
-  @include media-below("desktop-normal") {
-    padding: 32px;
-    min-width: 232px;
-  }
-
-  @include media-below("desktop-small") {
-    padding: 24px;
-    min-width: 212px;
-  }
-
-  @include media-below("tablet") {
-    padding: 16px;
-    min-width: 180px;
-  }
-}
 
 @mixin header-tickets-info {
   @include media-below("desktop-large") {
@@ -284,3 +307,5 @@
     width: 56px;
   }
 }
+
+//SHOW-HIGHTLIGHTS
