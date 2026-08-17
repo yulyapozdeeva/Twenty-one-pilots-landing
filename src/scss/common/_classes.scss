@@ -10,8 +10,53 @@
 }
 
 .meta-text {
-  color: colors.$gray-dark;
-  margin-bottom: 160px;
   @include mixins.text-16-italic;
-  @include mixins.header-tickets-info;
+}
+
+.section-intro {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 80px;
+
+  &__title {
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+    @include mixins.h2;
+  }
+
+  &__description {
+    @include mixins.text-24-regular;
+  }
+}
+
+.buy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 60px;
+
+  &__button {
+    padding: 40px;
+    background-color: colors.$red-primary;
+    color: colors.$white;
+    border-radius: 200px;
+
+    border: none;
+    min-width: 272px;
+    outline: none;
+    @include mixins.text-24-semi-bold;
+    @include mixins.buy-button;
+
+    &:hover {
+      background-color: colors.$red-hover;
+      cursor: pointer;
+    }
+  }
+
+  &__price {
+    @include mixins.text-20;
+  }
 }
