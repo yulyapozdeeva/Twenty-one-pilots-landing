@@ -61,6 +61,16 @@
   }
 }
 
+@mixin section-intro {
+  @include media-below("desktop-normal") {
+    margin-bottom: 60px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 40px;
+  }
+}
+
 // TYPOGRAPHY
 
 @mixin h1 {
@@ -153,6 +163,32 @@
 // LAYOUT
 
 @mixin content {
+  @include media-below("desktop-large") {
+    padding: 40px 40px 0px 40px;
+  }
+
+  @include media-below("desktop-normal") {
+    padding: 32px 32px 140px 32px;
+  }
+
+  @include media-below("desktop-medium") {
+    padding: 32px 28px 120px 28px;
+  }
+
+  @include media-below("desktop-small") {
+    padding: 24px 28px 120px 28px;
+  }
+
+  @include media-below("tablet") {
+    padding: 24px 24px 98px 24px;
+  }
+
+  @include media-below("mobile") {
+    padding: 24px 12px 98px 12px;
+  }
+}
+
+@mixin content-header {
   @include media-below("desktop-large") {
     padding: 40px;
   }
@@ -251,7 +287,6 @@
   }
 }
 
-
 @mixin header-tickets-info {
   @include media-below("desktop-large") {
     margin-bottom: 164px;
@@ -270,7 +305,7 @@
   }
 
   @include media-below("tablet") {
-    margin-bottom: 40px;
+    margin-bottom: 52px;
   }
 }
 
@@ -309,3 +344,194 @@
 }
 
 //SHOW-HIGHTLIGHTS
+
+@mixin show-highlights {
+  @include media-below("desktop-normal") {
+    min-height: auto;
+  }
+}
+
+@mixin show-highlights-bg-image {
+  @include media-below("desktop-normal") {
+    content: url("../../../assets/img/show-highlights_bg_1400-1647.png");
+  }
+
+  @include media-below("desktop-medium") {
+    content: url("../../../assets/img/show-highlights_bg_1200-1399.png");
+  }
+
+  @include media-below("tablet") {
+    content: url("../../../assets/img/show-highlights_bg_768-1023.png");
+  }
+
+  @include media-below("mobile") {
+    content: url("../../../assets/img/show-highlights_bg_320-767_top.png");
+  }
+}
+
+@mixin show-highlights-bg-image-mobile-bottom {
+  @include media-below("mobile") {
+    display: block;
+  }
+}
+
+@mixin show-highlights-audio {
+  @include media-below("desktop-large") {
+    right: 40px;
+  }
+
+  @include media-below("desktop-normal") {
+    right: 32px;
+    min-height: 780px;
+    top: 140px;
+  }
+
+  @include media-below("desktop-medium") {
+    top: 0;
+    min-height: auto;
+    right: 28px;
+    bottom: 0;
+    display: flex;
+    align-items: end;
+    flex-direction: row;
+  }
+
+  @include media-below("mobile") {
+    left: 0;
+    position: relative;
+    height: 88px;
+  }
+}
+
+@mixin show-highlights-audio-img {
+  @include media-below("desktop-normal") {
+    content: url("../../../assets/img/show-highlights_microphone_1400-1647.png");
+  }
+
+  @include media-below("desktop-medium") {
+    display: none;
+  }
+}
+
+@mixin show-highlights-cards {
+  @include media-below("desktop-large") {
+    max-width: 1166px;
+  }
+  @include media-below("desktop-normal") {
+    margin-bottom: 60px;
+    max-width: 1108px;
+  }
+
+  @include media-below("desktop-medium") {
+    max-width: 100%;
+    margin-bottom: 76px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 80px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 54px;
+  }
+
+  @include media-below("mobile") {
+    margin-bottom: 40px;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}
+
+@mixin show-highlights-cards-card {
+  @include media-below("desktop-normal") {
+    padding: 40px;
+  }
+
+  @include media-below("desktop-medium") {
+    max-width: 100%;
+  }
+
+  @include media-below("desktop-small") {
+    padding: 32px;
+    align-items: start;
+  }
+
+  @include media-below("tablet") {
+    padding: 24px;
+  }
+
+  @include media-below("mobile") {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+@mixin show-highlights-cards-svg {
+  @include media-below("tablet") {
+    width: 60px;
+  }
+}
+
+@mixin show-highlights-audio-button {
+  @include media-below("desktop-small") {
+    width: 80px;
+    height: 80px;
+  }
+
+  @include media-below("tablet") {
+    padding: 16px;
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@mixin show-highlights-audio-svg {
+  @include media-below("desktop-small") {
+    width: 40px;
+    height: 40px;
+  }
+
+  @include media-below("tablet") {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@mixin show-highlights-audio-player {
+  @include media-below("desktop-medium") {
+    margin-bottom: 120px;
+  }
+
+  @include media-below("desktop-small") {
+    width: 326px;
+  }
+
+  @include media-below("tablet") {
+    padding: 14px;
+    width: 252px;
+    gap: 14px;
+    margin-bottom: 98px;
+  }
+
+  @include media-below("mobile") {
+    margin-bottom: 0;
+  }
+}
+
+@mixin show-highlights-buy {
+  @include media-below("desktop-medium") {
+    margin-bottom: 16px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 20px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 14px;
+  }
+
+  @include media-below("mobile") {
+    margin-bottom: 32px;
+  }
+}
