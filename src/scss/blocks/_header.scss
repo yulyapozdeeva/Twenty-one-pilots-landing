@@ -10,6 +10,10 @@
   min-height: 980px;
   @include mixins.header;
 
+  &__content {
+    @include mixins.content-header;
+  }
+
   &__bg-image {
     position: absolute;
     top: 0;
