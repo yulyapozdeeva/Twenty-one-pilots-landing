@@ -1,0 +1,184 @@
+@use "../common/colors";
+@use "../common/fonts";
+@use "../common/mixins";
+
+.show-highlights {
+  background: linear-gradient(-111.277deg, #252525 39%, #767676 100%);
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  min-height: 1136px;
+  @include mixins.show-highlights;
+
+  &__show-info {
+    color: colors.$white;
+    @include mixins.meta-text-spacing;
+  }
+
+  &__title {
+    color: colors.$white;
+  }
+
+  &__description {
+    color: colors.$white;
+  }
+
+  &__bg-image {
+    position: absolute;
+    top: 0;
+    right: 0;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    mix-blend-mode: luminosity;
+    @include mixins.show-highlights-bg-image;
+  }
+
+  &__bg-image-mobile-bottom {
+    display: none;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    mix-blend-mode: luminosity;
+    @include mixins.show-highlights-bg-image-mobile-bottom;
+  }
+
+  &__buy {
+    margin-bottom: 0px;
+    @include mixins.show-highlights-buy;
+  }
+
+  &__price {
+    color: colors.$white;
+  }
+
+  &__audio {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    top: 180px;
+    right: 44px;
+    min-height: 956px;
+    @include mixins.show-highlights-audio;
+
+    &-player {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 20px;
+      min-height: auto;
+      width: 334px;
+      border-radius: 100px;
+      background-color: colors.$white_12;
+      margin-bottom: -52px;
+      padding: 20px;
+      @include mixins.show-highlights-audio-player;
+    }
+
+    &-button {
+      padding: 20px;
+      background-color: colors.$red-primary;
+      color: colors.$white;
+      border-radius: 200px;
+      max-width: 88px;
+      display: flex;
+      border: none;
+      outline: none;
+      @include mixins.show-highlights-audio-button;
+
+      &:hover {
+        background-color: colors.$red-hover;
+        cursor: pointer;
+      }
+    }
+
+    &-text {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: colors.$white;
+    }
+
+    &-title {
+      @include mixins.text-20;
+    }
+
+    &-description {
+      @include mixins.text-16-light;
+    }
+
+    &-img {
+      object-fit: cover;
+      @include mixins.show-highlights-audio-img;
+    }
+
+    &-svg {
+      @include mixins.show-highlights-audio-svg;
+    }
+  }
+  &__cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    max-width: 1208px;
+    gap: 0;
+    margin-bottom: 80px;
+    @include mixins.show-highlights-cards;
+
+    &-card {
+      max-width: 604px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 60px;
+      border-radius: 20px;
+      @include mixins.show-highlights-cards-card;
+
+      &:nth-child(1) {
+        border-bottom-right-radius: 0;
+      }
+      &:nth-child(2) {
+        border-bottom-left-radius: 0;
+      }
+      &:nth-child(3) {
+        border-top-right-radius: 0;
+      }
+      &:nth-child(4) {
+        border-top-left-radius: 0;
+      }
+
+      &-dim {
+        background-color: colors.$white_6;
+      }
+
+      &-light {
+        background-color: colors.$white_12;
+      }
+    }
+
+    &-text {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    &-title {
+      color: colors.$white;
+      @include mixins.text-24-regular;
+    }
+
+    &-description {
+      color: colors.$gray-medium;
+      @include mixins.text-20;
+    }
+
+    &-svg {
+      @include mixins.show-highlights-cards-svg;
+    }
+  }
+}

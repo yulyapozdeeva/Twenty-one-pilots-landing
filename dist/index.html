@@ -14,12 +14,7 @@
   <body>
     <header class="header">
       <div class="header__content content">
-        <img
-          src="../assets/img/header_bg.png"
-          alt="Группа"
-          class="header__bg-image"
-          aria-hidden="true" />
-        <p class="header__tickets-info">
+        <p class="header__tickets-info meta-text">
           По текущей цене осталось
           <span class="header__highlight">47 билетов</span>
         </p>
@@ -32,27 +27,155 @@
           <p class="header__group-description">Летний концерт в России</p>
         </div>
 
-        <div class="header__buy">
-          <button class="header__buy-button">Купить билет</button>
-          <p class="header__price">от 3 500 ₽</p>
+        <div class="header__buy buy">
+          <button class="buy__button">Купить билет</button>
+          <p class="header__price buy__price">от 3 500 ₽</p>
         </div>
 
         <div class="header__info">
           <div class="header__info-item">
-            <img src="../assets/svg/location-point.svg" aria-hidden="true" />
+            <img
+              src="../assets/svg/location-point.svg"
+              class="header__info-svg"
+              aria-hidden="true" />
             <p class="header__info-text">
               <span>Санкт-Петербург</span><span>Газпром Арена</span>
             </p>
           </div>
 
           <div class="header__info-item">
-            <img src="../assets/svg/calendar.svg" aria-hidden="true" />
+            <img
+              src="../assets/svg/calendar.svg"
+              class="header__info-svg"
+              aria-hidden="true" />
             <p class="header__info-text">
               <span>25 июля 2026</span><span>20:00</span>
             </p>
           </div>
         </div>
+
+        <img
+          src="../assets/img/header_bg.png"
+          alt="Группа"
+          class="header__bg-image"
+          aria-hidden="true" />
       </div>
     </header>
+
+    <div class="show-highlights">
+      <div class="show-highlights__content content">
+        <p class="show-highlights__show-info meta-text meta-gap">
+          2 часа живого выступления и любимые треки
+        </p>
+
+        <div class="section-intro">
+          <h2 class="show-highlights__title section-intro__title">
+            Что ждет вас на концерте
+          </h2>
+          <p class="show-highlights__description section-intro__description">
+            Живой звук, open-air атмосфера и&nbsp;большое летнее шоу
+          </p>
+        </div>
+
+        <div class="show-highlights__cards">
+          <div
+            class="show-highlights__cards-card show-highlights__cards-card-dim">
+            <img
+              src="../assets/svg/music.svg"
+              class="show-highlights__cards-svg"
+              aria-hidden="true" />
+
+            <div class="show-highlights__cards-text">
+              <div class="show-highlights__cards-title">Live-шоу</div>
+              <div class="show-highlights__cards-description">
+                Главные треки и&nbsp;живой звук
+              </div>
+            </div>
+          </div>
+          <div
+            class="show-highlights__cards-card show-highlights__cards-card-light">
+            <img
+              src="../assets/svg/sun.svg"
+              class="show-highlights__cards-svg"
+              aria-hidden="true" />
+
+            <div class="show-highlights__cards-text">
+              <div class="show-highlights__cards-title">Open air</div>
+              <div class="show-highlights__cards-description">
+                Летний концерт под&nbsp;открытым небом
+              </div>
+            </div>
+          </div>
+          <div
+            class="show-highlights__cards-card show-highlights__cards-card-light">
+            <img
+              src="../assets/svg/fire.svg"
+              class="show-highlights__cards-svg"
+              aria-hidden="true" />
+
+            <div class="show-highlights__cards-text">
+              <div class="show-highlights__cards-title">Свет и сцена</div>
+              <div class="show-highlights__cards-description">
+                Мощное визуальное оформление
+              </div>
+            </div>
+          </div>
+          <div
+            class="show-highlights__cards-card show-highlights__cards-card-dim">
+            <img
+              src="../assets/svg/shopping-bag.svg"
+              class="show-highlights__cards-svg"
+              aria-hidden="true" />
+
+            <div class="show-highlights__cards-text">
+              <div class="show-highlights__cards-title">Мерч и фото</div>
+              <div class="show-highlights__cards-description">
+                Фотозона и&nbsp;фирменные дропы
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="show-highlights__buy buy">
+          <button class="buy__button">Выбрать билет</button>
+          <p class="show-highlights__price buy__price">от 3 500 ₽</p>
+        </div>
+
+        <img
+          src="../assets/img/show-highlights_bg.png"
+          alt="Листья"
+          class="show-highlights__bg-image"
+          aria-hidden="true" />
+
+           <img
+          src="../assets/img/show-highlights_bg_320-767_bottom.png"
+          alt="Листья"
+          class="show-highlights__bg-image-mobile-bottom"
+          aria-hidden="true" />
+
+        <div class="show-highlights__audio">
+          <div class="show-highlights__audio-player">
+            <button class="show-highlights__audio-button">
+              <img
+                src="../assets/svg/play.svg"
+                class="show-highlights__audio-svg"
+                aria-hidden="true"
+                draggable="false" />
+            </button>
+            <div class="show-highlights__audio-text">
+              <div class="show-highlights__audio-title">Слушать фрагмент</div>
+              <div class="show-highlights__audio-description">The Hype</div>
+            </div>
+          </div>
+
+          <img
+            src="../assets/img/show-highlights_microphone.png"
+            alt="Микрофон"
+            class="show-highlights__audio-img"
+            aria-hidden="true"
+            draggable="false" />
+        </div>
+      </div>
+    </div>
   </body>
 </html>

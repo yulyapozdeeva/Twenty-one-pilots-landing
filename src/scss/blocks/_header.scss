@@ -8,6 +8,11 @@
   position: relative;
   overflow: hidden;
   min-height: 980px;
+  @include mixins.header;
+
+  &__content {
+    @include mixins.content-header;
+  }
 
   &__bg-image {
     position: absolute;
@@ -17,6 +22,7 @@
     height: auto;
     object-fit: contain;
     pointer-events: none;
+    @include mixins.header-bg-image;
   }
 
   &__highlight {
@@ -24,58 +30,39 @@
   }
 
   &__tickets-info {
-    font: fonts.$text-16-italic;
-    color: colors.$gray-dark;
     margin-bottom: 160px;
+    color: colors.$gray-dark;
+    @include mixins.header-tickets-info;
   }
 
   &__group {
     display: flex;
     flex-direction: column;
     margin-bottom: 60px;
+    @include mixins.header-group;
 
     &-name {
-      font: fonts.$h1;
       color: colors.$gray-text;
       margin-bottom: 16px;
       text-transform: uppercase;
       display: flex;
       flex-direction: column;
+      @include mixins.h1;
     }
 
     &-description {
-      font: fonts.$text-24-regular;
       color: colors.$gray-dark;
+      @include mixins.text-24-regular;
     }
   }
 
   &__buy {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
     margin-bottom: 60px;
-
-    &-button {
-      padding: 40px;
-      background-color: colors.$red-primary;
-      color: colors.$white;
-      border-radius: 200px;
-      font: fonts.$text-24-semi-bold;
-      border: none;
-      min-width: 272px;
-      outline: none;
-
-      &:hover {
-        background-color: colors.$red-hover;
-        cursor: pointer;
-      }
-    }
+    @include mixins.header-buy
   }
 
-  &__price {
-    font: fonts.$text-20;
-    color: colors.$gray-dark;
+  &__price{
+        color: colors.$gray-dark;
   }
 
   &__info {
@@ -83,6 +70,7 @@
     align-items: center;
     gap: 40px;
     flex-wrap: wrap;
+    @include mixins.header-info;
 
     &-item {
       display: flex;
@@ -91,10 +79,14 @@
     }
 
     &-text {
-      font: fonts.$text-24-regular;
       color: colors.$gray-dark;
       display: flex;
       flex-direction: column;
+      @include mixins.text-24-regular;
+    }
+
+    &-svg {
+      @include mixins.header-info-svg;
     }
   }
 }

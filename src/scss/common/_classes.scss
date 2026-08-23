@@ -1,6 +1,66 @@
+@use "./mixins";
+@use "./colors";
+
 .content {
   position: relative;
   max-width: 1832px;
-  padding: 44px;
+  padding: 44px 44px 0px 44px;
   margin: 0 auto;
+  min-height: 100%;
+  @include mixins.content;
+}
+
+.meta-text {
+  @include mixins.text-16-italic;
+}
+
+.meta-gap {
+  margin-bottom: 112px;
+}
+
+.section-intro {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 80px;
+  @include mixins.section-intro;
+
+  &__title {
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    @include mixins.h2;
+  }
+
+  &__description {
+    @include mixins.text-24-regular;
+  }
+}
+
+.buy {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+
+  &__button {
+    padding: 40px;
+    background-color: colors.$red-primary;
+    color: colors.$white;
+    border-radius: 200px;
+
+    border: none;
+    min-width: 272px;
+    outline: none;
+    @include mixins.text-24-semi-bold;
+    @include mixins.buy-button;
+
+    &:hover {
+      background-color: colors.$red-hover;
+      cursor: pointer;
+    }
+  }
+
+  &__price {
+    @include mixins.text-20;
+  }
 }
