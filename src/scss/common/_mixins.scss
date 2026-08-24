@@ -1,4 +1,8 @@
 @use "./colors";
+@use "./breakpoints";
+@use "./fonts";
+
+// COMMON
 
 @mixin figma-smoothing {
   -webkit-font-smoothing: antialiased;
@@ -6,6 +10,532 @@
   text-rendering: optimizeLegibility;
 }
 
-@mixin highlight {
-  color: colors.$red-primary;
+@mixin media-below($breakpoint) {
+  @if map-has-key(breakpoints.$breakpoints, $breakpoint) {
+    @media (max-width: map-get(breakpoints.$breakpoints, $breakpoint)) {
+      @content;
+    }
+  }
+}
+
+@mixin meta-text-spacing {
+  @include media-below("desktop-large") {
+    margin-bottom: 116px;
+  }
+
+  @include media-below("desktop-normal") {
+    margin-bottom: 84px;
+  }
+
+  @include media-below("desktop-medium") {
+    margin-bottom: 64px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 72px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 52px;
+  }
+}
+
+@mixin buy-button {
+  @include media-below("desktop-normal") {
+    padding: 32px;
+    min-width: 232px;
+  }
+
+  @include media-below("desktop-small") {
+    padding: 24px;
+    min-width: 212px;
+  }
+
+  @include media-below("tablet") {
+    padding: 16px;
+    min-width: 180px;
+  }
+}
+
+@mixin section-intro {
+  @include media-below("desktop-normal") {
+    margin-bottom: 60px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 40px;
+  }
+}
+
+// TYPOGRAPHY
+
+@mixin h1 {
+  font: fonts.$h1;
+
+  @include media-below("tablet") {
+    font-size: 80px;
+    line-height: 66px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 58px;
+    line-height: 48px;
+  }
+}
+
+@mixin h2 {
+  font: fonts.$h2;
+
+  @include media-below("tablet") {
+    font-size: 52px;
+    line-height: 52px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 38px;
+    line-height: 38px;
+  }
+}
+
+@mixin h3 {
+  font: fonts.$h3;
+
+  @include media-below("tablet") {
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 28px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-24-semi-bold {
+  font: fonts.$text-24-semi-bold;
+
+  @include media-below("tablet") {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-24-regular {
+  font: fonts.$text-24-regular;
+
+  @include media-below("tablet") {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-20 {
+  font: fonts.$text-20;
+
+  @include media-below("tablet") {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@mixin text-16-light {
+  font: fonts.$text-16-light;
+
+  @include media-below("tablet") {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+
+@mixin text-16-italic {
+  font: fonts.$text-16-italic;
+
+  @include media-below("tablet") {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+
+// LAYOUT
+
+@mixin content {
+  @include media-below("desktop-huge") {
+    padding: 44px 44px 0px 44px;
+  }
+
+  @include media-below("desktop-large") {
+    padding: 40px 40px 0px 40px;
+  }
+
+  @include media-below("desktop-normal") {
+    padding: 32px 32px 140px 32px;
+  }
+
+  @include media-below("desktop-medium") {
+    padding: 32px 28px 120px 28px;
+  }
+
+  @include media-below("desktop-small") {
+    padding: 24px 28px 120px 28px;
+  }
+
+  @include media-below("tablet") {
+    padding: 24px 24px 98px 24px;
+  }
+
+  @include media-below("mobile") {
+    padding: 24px 12px 98px 12px;
+  }
+}
+
+@mixin content-header {
+  @include media-below("desktop-huge") {
+    padding: 44px;
+  }
+
+  @include media-below("desktop-large") {
+    padding: 40px;
+  }
+
+  @include media-below("desktop-normal") {
+    padding: 32px;
+  }
+
+  @include media-below("desktop-medium") {
+    padding: 32px 28px;
+  }
+
+  @include media-below("desktop-small") {
+    padding: 24px 28px;
+  }
+
+  @include media-below("tablet") {
+    padding: 24px;
+  }
+
+  @include media-below("mobile") {
+    padding: 24px 12px;
+  }
+}
+
+// HEADER
+
+@mixin header {
+  @include media-below("desktop-normal") {
+    min-height: 848px;
+  }
+
+  @include media-below("desktop-medium") {
+    min-height: 808px;
+  }
+
+  @include media-below("tablet") {
+    min-height: 840px;
+  }
+
+  @include media-below("mobile") {
+    min-height: auto;
+  }
+}
+
+@mixin header-bg-image {
+  @include media-below("desktop-large") {
+    content: url("../../../assets/img/header_bg_1648-1819.png");
+  }
+
+  @include media-below("desktop-normal") {
+    content: url("../../../assets/img/header_bg_1400-1647.png");
+  }
+
+  @include media-below("desktop-medium") {
+    content: url("../../../assets/img/header_bg_1200-1399.png");
+  }
+
+  @include media-below("desktop-small") {
+    content: url("../../../assets/img/header_bg_1024-1199.png");
+  }
+
+  @include media-below("tablet") {
+    content: url("../../../assets/img/header_bg_768-1023.png");
+    position: static;
+    display: block;
+    width: calc(100% + 48px);
+    max-width: none;
+    height: auto;
+    margin-left: -24px;
+    margin-bottom: -24px;
+  }
+
+  @include media-below("mobile") {
+    content: url("../../../assets/img/header_bg_320-767.png");
+    width: calc(100% + 24px);
+    margin-left: -12px;
+  }
+}
+
+@mixin header-info {
+  @include media-below("desktop-normal") {
+    flex-direction: column;
+    align-items: start;
+    gap: 32px;
+  }
+
+  @include media-below("desktop-small") {
+    gap: 24px;
+  }
+
+  @include media-below("tablet") {
+    flex-direction: row;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+}
+
+@mixin header-tickets-info {
+  @include media-below("desktop-large") {
+    margin-bottom: 164px;
+  }
+
+  @include media-below("desktop-normal") {
+    margin-bottom: 84px;
+  }
+
+  @include media-below("desktop-medium") {
+    margin-bottom: 64px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 72px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 52px;
+  }
+}
+
+@mixin header-group {
+  @include media-below("desktop-normal") {
+    margin-bottom: 40px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 32px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 24px;
+  }
+}
+
+@mixin header-buy {
+  @include media-below("desktop-normal") {
+    margin-bottom: 40px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 32px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 24px;
+  }
+}
+
+@mixin header-info-svg {
+  @include media-below("tablet") {
+    width: 56px;
+  }
+}
+
+//SHOW-HIGHTLIGHTS
+
+@mixin show-highlights {
+  @include media-below("desktop-normal") {
+    min-height: auto;
+  }
+}
+
+@mixin show-highlights-bg-image {
+  @include media-below("desktop-normal") {
+    content: url("../../../assets/img/show-highlights_bg_1400-1647.png");
+  }
+
+  @include media-below("desktop-medium") {
+    content: url("../../../assets/img/show-highlights_bg_1200-1399.png");
+  }
+
+  @include media-below("tablet") {
+    content: url("../../../assets/img/show-highlights_bg_768-1023.png");
+  }
+
+  @include media-below("mobile") {
+    content: url("../../../assets/img/show-highlights_bg_320-767_top.png");
+  }
+}
+
+@mixin show-highlights-bg-image-mobile-bottom {
+  @include media-below("mobile") {
+    display: block;
+  }
+}
+
+@mixin show-highlights-audio {
+  @include media-below("desktop-large") {
+    right: 40px;
+  }
+
+  @include media-below("desktop-normal") {
+    right: 32px;
+    min-height: 780px;
+    top: 140px;
+  }
+
+  @include media-below("desktop-medium") {
+    top: 0;
+    min-height: auto;
+    right: 28px;
+    bottom: 0;
+    display: flex;
+    align-items: end;
+    flex-direction: row;
+  }
+
+  @include media-below("mobile") {
+    left: 0;
+    position: relative;
+    height: 88px;
+  }
+}
+
+@mixin show-highlights-audio-img {
+  @include media-below("desktop-normal") {
+    content: url("../../../assets/img/show-highlights_microphone_1400-1647.png");
+  }
+
+  @include media-below("desktop-medium") {
+    display: none;
+  }
+}
+
+@mixin show-highlights-cards {
+  @include media-below("desktop-large") {
+    max-width: 1166px;
+  }
+  @include media-below("desktop-normal") {
+    margin-bottom: 60px;
+    max-width: 1108px;
+  }
+
+  @include media-below("desktop-medium") {
+    max-width: 100%;
+    margin-bottom: 76px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 80px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 54px;
+  }
+
+  @include media-below("mobile") {
+    margin-bottom: 40px;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(238px, 1fr));
+  }
+}
+
+@mixin show-highlights-card {
+  @include media-below("desktop-normal") {
+    padding: 40px;
+  }
+
+  @include media-below("desktop-medium") {
+    max-width: 100%;
+  }
+
+  @include media-below("desktop-small") {
+    padding: 32px;
+    align-items: start;
+  }
+
+  @include media-below("tablet") {
+    padding: 24px;
+  }
+
+  @include media-below("mobile") {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+@mixin show-highlights-card-svg {
+  @include media-below("tablet") {
+    width: 60px;
+  }
+}
+
+@mixin show-highlights-audio-button {
+  @include media-below("desktop-small") {
+    width: 80px;
+    height: 80px;
+  }
+
+  @include media-below("tablet") {
+    padding: 16px;
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@mixin show-highlights-audio-svg {
+  @include media-below("desktop-small") {
+    width: 40px;
+    height: 40px;
+  }
+
+  @include media-below("tablet") {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@mixin show-highlights-audio-player {
+  @include media-below("desktop-medium") {
+    margin-bottom: 120px;
+  }
+
+  @include media-below("desktop-small") {
+    width: 326px;
+  }
+
+  @include media-below("tablet") {
+    padding: 14px;
+    width: 252px;
+    gap: 14px;
+    margin-bottom: 98px;
+  }
+
+  @include media-below("mobile") {
+    margin-bottom: 0;
+  }
+}
+
+@mixin show-highlights-buy {
+  @include media-below("desktop-medium") {
+    margin-bottom: 16px;
+  }
+
+  @include media-below("desktop-small") {
+    margin-bottom: 20px;
+  }
+
+  @include media-below("tablet") {
+    margin-bottom: 14px;
+  }
+
+  @include media-below("mobile") {
+    margin-bottom: 32px;
+  }
 }

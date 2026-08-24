@@ -14,14 +14,9 @@
   <body>
     <header class="header">
       <div class="header__content content">
-        <img
-          src="../assets/img/header_bg.png"
-          alt="Группа"
-          class="header__bg-image"
-          aria-hidden="true" />
-        <p class="header__tickets-info">
+        <p class="header__tickets-info meta-text">
           По текущей цене осталось
-          <span class="header__highlight">47 билетов</span>
+          <span class="highlight">47 билетов</span>
         </p>
 
         <div class="header__group">
@@ -32,27 +27,243 @@
           <p class="header__group-description">Летний концерт в России</p>
         </div>
 
-        <div class="header__buy">
-          <button class="header__buy-button">Купить билет</button>
-          <p class="header__price">от 3 500 ₽</p>
+        <div class="header__buy buy">
+          <button class="buy__button">Купить билет</button>
+          <p class="header__price buy__price">от 3 500 ₽</p>
         </div>
 
         <div class="header__info">
           <div class="header__info-item">
-            <img src="../assets/svg/location-point.svg" aria-hidden="true" />
+            <img
+              src="../assets/svg/location-point.svg"
+              class="header__info-svg"
+              aria-hidden="true" />
             <p class="header__info-text">
               <span>Санкт-Петербург</span><span>Газпром Арена</span>
             </p>
           </div>
 
           <div class="header__info-item">
-            <img src="../assets/svg/calendar.svg" aria-hidden="true" />
+            <img
+              src="../assets/svg/calendar.svg"
+              class="header__info-svg"
+              aria-hidden="true" />
             <p class="header__info-text">
               <span>25 июля 2026</span><span>20:00</span>
             </p>
           </div>
         </div>
+
+        <img
+          src="../assets/img/header_bg.png"
+          alt="Группа"
+          class="header__bg-image"
+          aria-hidden="true" />
       </div>
     </header>
+
+    <div class="show-highlights">
+      <div class="show-highlights__content content">
+        <p class="show-highlights__show-info meta-text meta-gap">
+          2 часа живого выступления и любимые треки
+        </p>
+
+        <div class="section-intro">
+          <h2 class="show-highlights__title section-intro__title">
+            Что ждет вас на концерте
+          </h2>
+          <p class="show-highlights__description section-intro__description">
+            Живой звук, open-air атмосфера и&nbsp;большое летнее шоу
+          </p>
+        </div>
+
+        <div class="show-highlights__cards">
+          <div class="show-highlights__card show-highlights__card-dim">
+            <img
+              src="../assets/svg/music.svg"
+              class="show-highlights__card-svg"
+              aria-hidden="true" />
+
+            <div class="show-highlights__card-text">
+              <div class="show-highlights__card-title">Live-шоу</div>
+              <div class="show-highlights__card-description">
+                Главные треки и&nbsp;живой звук
+              </div>
+            </div>
+          </div>
+          <div class="show-highlights__card show-highlights__card-light">
+            <img
+              src="../assets/svg/sun.svg"
+              class="show-highlights__card-svg"
+              aria-hidden="true" />
+
+            <div class="show-highlights__card-text">
+              <div class="show-highlights__card-title">Open air</div>
+              <div class="show-highlights__card-description">
+                Летний концерт под&nbsp;открытым небом
+              </div>
+            </div>
+          </div>
+          <div class="show-highlights__card show-highlights__card-light">
+            <img
+              src="../assets/svg/fire.svg"
+              class="show-highlights__card-svg"
+              aria-hidden="true" />
+
+            <div class="show-highlights__card-text">
+              <div class="show-highlights__card-title">Свет и сцена</div>
+              <div class="show-highlights__card-description">
+                Мощное визуальное оформление
+              </div>
+            </div>
+          </div>
+          <div class="show-highlights__card show-highlights__card-dim">
+            <img
+              src="../assets/svg/shopping-bag.svg"
+              class="show-highlights__card-svg"
+              aria-hidden="true" />
+
+            <div class="show-highlights__card-text">
+              <div class="show-highlights__card-title">Мерч и фото</div>
+              <div class="show-highlights__card-description">
+                Фотозона и&nbsp;фирменные дропы
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="show-highlights__buy buy">
+          <button class="buy__button">Выбрать билет</button>
+          <p class="show-highlights__price buy__price">от 3 500 ₽</p>
+        </div>
+
+        <img
+          src="../assets/img/show-highlights_bg.png"
+          alt="Листья"
+          class="show-highlights__bg-image"
+          aria-hidden="true" />
+
+        <img
+          src="../assets/img/show-highlights_bg_320-767_bottom.png"
+          alt="Листья"
+          class="show-highlights__bg-image-mobile-bottom"
+          aria-hidden="true" />
+
+        <div class="show-highlights__audio">
+          <div class="show-highlights__audio-player">
+            <button class="show-highlights__audio-button">
+              <img
+                src="../assets/svg/play.svg"
+                class="show-highlights__audio-svg"
+                aria-hidden="true"
+                draggable="false" />
+            </button>
+            <div class="show-highlights__audio-text">
+              <div class="show-highlights__audio-title">Слушать фрагмент</div>
+              <div class="show-highlights__audio-description">The Hype</div>
+            </div>
+          </div>
+
+          <img
+            src="../assets/img/show-highlights_microphone.png"
+            alt="Микрофон"
+            class="show-highlights__audio-img"
+            aria-hidden="true"
+            draggable="false" />
+        </div>
+      </div>
+    </div>
+
+    <div class="ticket-selection">
+      <div class="ticket-selection__content content">
+        <p class="ticket-selection__tickets-info meta-text meta-gap">
+          По текущей цене осталось
+          <span class="highlight">47 билетов</span>
+        </p>
+
+        <div class="section-intro">
+          <h2 class="ticket-selection__title section-intro__title">
+            Выберите билет
+          </h2>
+          <p class="ticket-selection__description section-intro__description">
+            Электронный билет придет на&nbsp;почту сразу после оплаты
+          </p>
+        </div>
+
+        <div class="ticket-selection__cards">
+          <div class="ticket-selection__card">
+            <div class="ticket-selection__card-text">
+              <div class="ticket-selection__card-title">Танцпол</div>
+              <div class="ticket-selection__card-description">
+                Свободное размещение перед&nbsp;сценой
+              </div>
+              <div class="ticket-selection__card-price">3 500 ₽</div>
+            </div>
+
+            <div class="ticket-selection__buy buy">
+              <button class="buy__button white-button">Купить билет</button>
+            </div>
+
+            <img
+              src="../assets/img/ticket-selection_card_branch.png"
+              class="ticket-selection__card-branch"
+              aria-hidden="true" />
+
+            <img
+              src="../assets/img/ticket-selection_card_dancefloor.png"
+              class="ticket-selection__card-man"
+              aria-hidden="true" />
+          </div>
+
+                    <div class="ticket-selection__card">
+            <div class="ticket-selection__card-text">
+              <div class="ticket-selection__card-title">Фан-зона</div>
+              <div class="ticket-selection__card-description">
+                Ближе к сцене и&nbsp;больше эмоций
+              </div>
+              <div class="ticket-selection__card-price">5 500 ₽</div>
+            </div>
+
+            <div class="ticket-selection__buy buy">
+              <button class="buy__button white-button">Купить билет</button>
+            </div>
+
+            <img
+              src="../assets/img/ticket-selection_card_branch.png"
+              class="ticket-selection__card-branch"
+              aria-hidden="true" />
+
+            <img
+              src="../assets/img/ticket-selection_card_fanzone.png"
+              class="ticket-selection__card-man"
+              aria-hidden="true" />
+          </div>
+
+                    <div class="ticket-selection__card">
+            <div class="ticket-selection__card-text">
+              <div class="ticket-selection__card-title">VIP</div>
+              <div class="ticket-selection__card-description">
+                Отдельная зона и&nbsp;лучший обзор
+              </div>
+              <div class="ticket-selection__card-price">9 500 ₽</div>
+            </div>
+
+            <div class="ticket-selection__buy buy">
+              <button class="buy__button white-button">Купить билет</button>
+            </div>
+
+            <img
+              src="../assets/img/ticket-selection_card_branch.png"
+              class="ticket-selection__card-branch"
+              aria-hidden="true" />
+
+            <img
+              src="../assets/img/ticket-selection_card_vip.png"
+              class="ticket-selection__card-man"
+              aria-hidden="true" />
+          </div>
+        </div>
+      </div>
+    </div>
   </body>
 </html>
