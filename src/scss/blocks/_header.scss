@@ -25,10 +25,6 @@
     @include mixins.header-bg-image;
   }
 
-  &__highlight {
-    @include mixins.highlight;
-  }
-
   &__tickets-info {
     margin-bottom: 160px;
     color: colors.$gray-dark;
