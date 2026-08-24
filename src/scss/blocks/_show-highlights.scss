@@ -3,7 +3,7 @@
 @use "../common/mixins";
 
 .show-highlights {
-  background: linear-gradient(-111.277deg, #252525 39%, #767676 100%);
+  background: linear-gradient(-110.294deg, #252525 52%, #3F3F3F 100%);
   width: 100%;
   position: relative;
   overflow: hidden;
@@ -129,36 +129,35 @@
     gap: 0;
     margin-bottom: 80px;
     @include mixins.show-highlights-cards;
+  }
+  &__card {
+    max-width: 604px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 60px;
+    border-radius: 20px;
+    @include mixins.show-highlights-card;
 
-    &-card {
-      max-width: 604px;
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      padding: 60px;
-      border-radius: 20px;
-      @include mixins.show-highlights-cards-card;
+    &:nth-child(1) {
+      border-bottom-right-radius: 0;
+    }
+    &:nth-child(2) {
+      border-bottom-left-radius: 0;
+    }
+    &:nth-child(3) {
+      border-top-right-radius: 0;
+    }
+    &:nth-child(4) {
+      border-top-left-radius: 0;
+    }
 
-      &:nth-child(1) {
-        border-bottom-right-radius: 0;
-      }
-      &:nth-child(2) {
-        border-bottom-left-radius: 0;
-      }
-      &:nth-child(3) {
-        border-top-right-radius: 0;
-      }
-      &:nth-child(4) {
-        border-top-left-radius: 0;
-      }
+    &-dim {
+      background-color: colors.$white_6;
+    }
 
-      &-dim {
-        background-color: colors.$white_6;
-      }
-
-      &-light {
-        background-color: colors.$white_12;
-      }
+    &-light {
+      background-color: colors.$white_12;
     }
 
     &-text {
@@ -178,7 +177,7 @@
     }
 
     &-svg {
-      @include mixins.show-highlights-cards-svg;
+      @include mixins.show-highlights-card-svg;
     }
   }
 }
