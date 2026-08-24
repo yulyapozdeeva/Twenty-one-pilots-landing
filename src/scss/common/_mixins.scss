@@ -10,10 +10,6 @@
   text-rendering: optimizeLegibility;
 }
 
-@mixin highlight {
-  color: colors.$red-primary;
-}
-
 @mixin media-below($breakpoint) {
   @if map-has-key(breakpoints.$breakpoints, $breakpoint) {
     @media (max-width: map-get(breakpoints.$breakpoints, $breakpoint)) {
@@ -163,6 +159,10 @@
 // LAYOUT
 
 @mixin content {
+  @include media-below("desktop-huge") {
+    padding: 44px 44px 0px 44px;
+  }
+
   @include media-below("desktop-large") {
     padding: 40px 40px 0px 40px;
   }
@@ -189,6 +189,10 @@
 }
 
 @mixin content-header {
+  @include media-below("desktop-huge") {
+    padding: 44px;
+  }
+
   @include media-below("desktop-large") {
     padding: 40px;
   }
@@ -438,11 +442,11 @@
   @include media-below("mobile") {
     margin-bottom: 40px;
     gap: 16px;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(238px, 1fr));
   }
 }
 
-@mixin show-highlights-cards-card {
+@mixin show-highlights-card {
   @include media-below("desktop-normal") {
     padding: 40px;
   }
@@ -466,7 +470,7 @@
   }
 }
 
-@mixin show-highlights-cards-svg {
+@mixin show-highlights-card-svg {
   @include media-below("tablet") {
     width: 60px;
   }

@@ -10,6 +10,10 @@
   @include mixins.content;
 }
 
+.highlight {
+  color: colors.$red-primary;
+}
+
 .meta-text {
   @include mixins.text-16-italic;
 }
@@ -62,5 +66,14 @@
 
   &__price {
     @include mixins.text-20;
+  }
+}
+
+.white-button {
+  background-color: colors.$white_12;
+
+  &:hover {
+    background-color: colors.$white_34;
+    cursor: pointer;
   }
 }
