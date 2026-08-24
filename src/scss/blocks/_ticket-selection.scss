@@ -1,0 +1,78 @@
+@use "../common/colors";
+@use "../common/fonts";
+@use "../common/mixins";
+
+.ticket-selection {
+  min-height: 1000px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  &__title {
+    color: colors.$gray-text;
+  }
+
+  &__description {
+    color: colors.$gray-dark;
+  }
+
+  &__cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    padding: 60px;
+    border-radius: 20px 20px 0px 20px;
+    gap: 40px;
+    position: relative;
+
+    &:nth-child(1) {
+      background: linear-gradient(-110.294deg, #252525 52%, #3F3F3F 100%);
+    }
+
+    &:nth-child(2) {
+      background:
+        linear-gradient(-102.078deg, #f73a19 0%, #ff6b57 100%);
+    }
+
+    &:nth-child(3) {
+      background: linear-gradient(-144.767deg, #000000 0%, #252525 100%);
+    }
+
+    &-text {
+      color: colors.$white;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    &-title {
+      @include mixins.text-24-semi-bold;
+    }
+
+    &-description {
+      @include mixins.text-20;
+    }
+
+    &-price {
+      @include mixins.h3;
+    }
+
+    &-branch {
+      position: absolute;
+      mix-blend-mode: luminosity;
+      bottom: 68px;
+      right: 0;
+    }
+
+    &-man {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+    }
+  }
+}
