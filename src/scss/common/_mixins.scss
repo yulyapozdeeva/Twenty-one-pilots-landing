@@ -1,6 +1,5 @@
 @use "./colors";
 @use "./breakpoints";
-@use "./fonts";
 
 // COMMON
 
@@ -25,7 +24,9 @@
 // TYPOGRAPHY
 
 @mixin h1 {
-  font: fonts.$h1;
+  font:
+    900 100px/88px "Inter",
+    sans-serif;
 
   @include media-below("tablet") {
     font-size: 80px;
@@ -39,7 +40,9 @@
 }
 
 @mixin h2 {
-  font: fonts.$h2;
+  font:
+    700 72px/72px "Inter",
+    sans-serif;
 
   @include media-below("tablet") {
     font-size: 52px;
@@ -53,7 +56,9 @@
 }
 
 @mixin h3 {
-  font: fonts.$h3;
+  font:
+    700 52px/52px "Inter",
+    sans-serif;
 
   @include media-below("tablet") {
     font-size: 32px;
@@ -67,7 +72,9 @@
 }
 
 @mixin text-24-semi-bold {
-  font: fonts.$text-24-semi-bold;
+  font:
+    600 24px/32px "Inter",
+    sans-serif;
 
   @include media-below("tablet") {
     font-size: 20px;
@@ -76,7 +83,9 @@
 }
 
 @mixin text-24-regular {
-  font: fonts.$text-24-regular;
+  font:
+    400 24px/32px "Inter",
+    sans-serif;
 
   @include media-below("tablet") {
     font-size: 20px;
@@ -85,7 +94,9 @@
 }
 
 @mixin text-20 {
-  font: fonts.$text-20;
+  font:
+    400 20px/28px "Inter",
+    sans-serif;
 
   @include media-below("tablet") {
     font-size: 16px;
@@ -94,7 +105,9 @@
 }
 
 @mixin text-16-light {
-  font: fonts.$text-16-light;
+  font:
+    300 16px/24px "Inter",
+    sans-serif;
 
   @include media-below("tablet") {
     font-size: 14px;
@@ -103,7 +116,9 @@
 }
 
 @mixin text-16-italic {
-  font: fonts.$text-16-italic;
+  font:
+    italic 300 16px/24px "Inter",
+    sans-serif;
 
   @include media-below("tablet") {
     font-size: 14px;
