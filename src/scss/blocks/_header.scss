@@ -7,7 +7,22 @@
   position: relative;
   overflow: hidden;
   min-height: 980px;
-  @include mixins.header;
+
+  @include mixins.media-below("desktop-normal") {
+    min-height: 848px;
+  }
+
+  @include mixins.media-below("desktop-medium") {
+    min-height: 808px;
+  }
+
+  @include mixins.media-below("tablet") {
+    min-height: 840px;
+  }
+
+  @include mixins.media-below("mobile") {
+    min-height: 796px;
+  }
 
   &__bg-image {
     position: absolute;
@@ -17,7 +32,39 @@
     height: auto;
     object-fit: contain;
     pointer-events: none;
-    @include mixins.header-bg-image;
+
+    @include mixins.media-below("desktop-large") {
+      content: url("../../../assets/img/header_bg_1648-1819.png");
+    }
+
+    @include mixins.media-below("desktop-normal") {
+      content: url("../../../assets/img/header_bg_1400-1647.png");
+    }
+
+    @include mixins.media-below("desktop-medium") {
+      content: url("../../../assets/img/header_bg_1200-1399.png");
+    }
+
+    @include mixins.media-below("desktop-small") {
+      content: url("../../../assets/img/header_bg_1024-1199.png");
+    }
+
+    @include mixins.media-below("tablet") {
+      content: url("../../../assets/img/header_bg_768-1023.png");
+      position: static;
+      display: block;
+      width: calc(100% + 48px);
+      max-width: none;
+      height: auto;
+      margin-left: -24px;
+      margin-bottom: -24px;
+    }
+
+    @include mixins.media-below("mobile") {
+      content: url("../../../assets/img/header_bg_320-767.png");
+      width: calc(100% + 24px);
+      margin-left: -12px;
+    }
   }
 
   &__highlight {
@@ -28,14 +75,44 @@
     color: colors.$gray-dark;
     margin-bottom: 160px;
     @include mixins.text-16-italic;
-    @include mixins.header-tickets-info;
+
+    @include mixins.media-below("desktop-large") {
+      margin-bottom: 164px;
+    }
+
+    @include mixins.media-below("desktop-normal") {
+      margin-bottom: 84px;
+    }
+
+    @include mixins.media-below("desktop-medium") {
+      margin-bottom: 64px;
+    }
+
+    @include mixins.media-below("desktop-small") {
+      margin-bottom: 72px;
+    }
+
+    @include mixins.media-below("tablet") {
+      margin-bottom: 40px;
+    }
   }
 
   &__group {
     display: flex;
     flex-direction: column;
     margin-bottom: 60px;
-    @include mixins.header-group;
+
+    @include mixins.media-below("desktop-normal") {
+      margin-bottom: 40px;
+    }
+
+    @include mixins.media-below("desktop-small") {
+      margin-bottom: 32px;
+    }
+
+    @include mixins.media-below("tablet") {
+      margin-bottom: 24px;
+    }
 
     &-name {
       color: colors.$gray-text;
@@ -58,7 +135,18 @@
     flex-wrap: wrap;
     gap: 20px;
     margin-bottom: 60px;
-    @include mixins.header-buy;
+
+    @include mixins.media-below("desktop-normal") {
+      margin-bottom: 40px;
+    }
+
+    @include mixins.media-below("desktop-small") {
+      margin-bottom: 32px;
+    }
+
+    @include mixins.media-below("tablet") {
+      margin-bottom: 24px;
+    }
 
     &-button {
       padding: 40px;
@@ -70,7 +158,21 @@
       min-width: 272px;
       outline: none;
       @include mixins.text-24-semi-bold;
-      @include mixins.header-buy-button;
+
+      @include mixins.media-below("desktop-normal") {
+        padding: 32px;
+        min-width: 232px;
+      }
+
+      @include mixins.media-below("desktop-small") {
+        padding: 24px;
+        min-width: 212px;
+      }
+
+      @include mixins.media-below("tablet") {
+        padding: 16px;
+        min-width: 180px;
+      }
 
       &:hover {
         background-color: colors.$red-hover;
@@ -89,7 +191,22 @@
     align-items: center;
     gap: 40px;
     flex-wrap: wrap;
-    @include mixins.header-info;
+
+    @include mixins.media-below("desktop-normal") {
+      flex-direction: column;
+      align-items: start;
+      gap: 32px;
+    }
+
+    @include mixins.media-below("desktop-small") {
+      gap: 24px;
+    }
+
+    @include mixins.media-below("tablet") {
+      flex-direction: row;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
 
     &-item {
       display: flex;
@@ -105,7 +222,9 @@
     }
 
     &-svg {
-      @include mixins.header-info-svg;
+      @include mixins.media-below("tablet") {
+        width: 56px;
+      }
     }
   }
 }
