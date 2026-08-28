@@ -35,29 +35,8 @@
      object-fit: contain;
   pointer-events: none;
 }
-@media (max-width: 1819px) {
-  .header__bg-image {
-    content: url("../../../assets/img/header_bg_1648-1819.png");
-  }
-}
-@media (max-width: 1647px) {
-  .header__bg-image {
-    content: url("../../../assets/img/header_bg_1400-1647.png");
-  }
-}
-@media (max-width: 1399px) {
-  .header__bg-image {
-    content: url("../../../assets/img/header_bg_1200-1399.png");
-  }
-}
-@media (max-width: 1199px) {
-  .header__bg-image {
-    content: url("../../../assets/img/header_bg_1024-1199.png");
-  }
-}
 @media (max-width: 1023px) {
   .header__bg-image {
-    content: url("../../../assets/img/header_bg_768-1023.png");
     position: static;
     display: block;
     width: calc(100% + 48px);
@@ -69,10 +48,12 @@
 }
 @media (max-width: 767px) {
   .header__bg-image {
-    content: url("../../../assets/img/header_bg_320-767.png");
     width: calc(100% + 24px);
     margin-left: -12px;
   }
+}
+.header__bg-picture {
+  display: contents;
 }
 .header__highlight {
   color: #ff5a3c;
@@ -274,6 +255,10 @@
     font-size: 20px;
     line-height: 28px;
   }
+}
+.header__info-svg {
+  width: 68px;
+  height: auto;
 }
 @media (max-width: 1023px) {
   .header__info-svg {

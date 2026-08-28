@@ -33,24 +33,7 @@
     object-fit: contain;
     pointer-events: none;
 
-    @include mixins.media-below("desktop-large") {
-      content: url("../../../assets/img/header_bg_1648-1819.png");
-    }
-
-    @include mixins.media-below("desktop-normal") {
-      content: url("../../../assets/img/header_bg_1400-1647.png");
-    }
-
-    @include mixins.media-below("desktop-medium") {
-      content: url("../../../assets/img/header_bg_1200-1399.png");
-    }
-
-    @include mixins.media-below("desktop-small") {
-      content: url("../../../assets/img/header_bg_1024-1199.png");
-    }
-
     @include mixins.media-below("tablet") {
-      content: url("../../../assets/img/header_bg_768-1023.png");
       position: static;
       display: block;
       width: calc(100% + 48px);
@@ -59,12 +42,14 @@
       margin-left: -24px;
       margin-bottom: -24px;
     }
-
     @include mixins.media-below("mobile") {
-      content: url("../../../assets/img/header_bg_320-767.png");
       width: calc(100% + 24px);
       margin-left: -12px;
     }
+  }
+
+  &__bg-picture {
+    display: contents;
   }
 
   &__highlight {
@@ -222,6 +207,8 @@
     }
 
     &-svg {
+      width: 68px;
+      height: auto;
       @include mixins.media-below("tablet") {
         width: 56px;
       }

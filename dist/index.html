@@ -14,7 +14,6 @@
   <body>
     <header class="header">
       <div class="header__content content">
-        
         <p class="header__tickets-info">
           По текущей цене осталось
           <span class="header__highlight">47 билетов</span>
@@ -35,25 +34,50 @@
 
         <div class="header__info">
           <div class="header__info-item">
-            <img src="../assets/svg/location-point.svg" class="header__info-svg" aria-hidden="true" />
+            <img
+              src="../assets/svg/location-point.svg"
+              class="header__info-svg"
+              aria-hidden="true" />
             <p class="header__info-text">
               <span>Санкт-Петербург</span><span>Газпром Арена</span>
             </p>
           </div>
 
           <div class="header__info-item">
-            <img src="../assets/svg/calendar.svg" class="header__info-svg aria-hidden="true" />
+            <img
+              src="../assets/svg/calendar.svg"
+              class="header__info-svg"
+              aria-hidden="true" />
             <p class="header__info-text">
               <span>25 июля 2026</span><span>20:00</span>
             </p>
           </div>
         </div>
-        
-        <img
-          src="../assets/img/header_bg.png"
-          alt="Группа"
-          class="header__bg-image"
-          aria-hidden="true" />
+
+        <picture class="header__bg-picture">
+          <source
+            media="(max-width: 767px)"
+            srcset="../assets/img/header_bg_320-767.png" />
+          <source
+            media="(max-width: 1023px)"
+            srcset="../assets/img/header_bg_768-1023.png" />
+          <source
+            media="(max-width: 1199px)"
+            srcset="../assets/img/header_bg_1024-1199.png" />
+          <source
+            media="(max-width: 1399px)"
+            srcset="../assets/img/header_bg_1200-1399.png" />
+          <source
+            media="(max-width: 1647px)"
+            srcset="../assets/img/header_bg_1400-1647.png" />
+          <source
+            media="(max-width: 1819px)"
+            srcset="../assets/img/header_bg_1648-1819.png" />
+          <img
+            src="../assets/img/header_bg.png"
+            class="header__bg-image"
+            aria-hidden="true" />
+        </picture>
       </div>
     </header>
   </body>
