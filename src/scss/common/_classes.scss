@@ -1,6 +1,32 @@
+@use "./mixins";
+
 .content {
   position: relative;
   max-width: 1832px;
   padding: 44px;
   margin: 0 auto;
+
+  @include mixins.media-below("desktop-large") {
+    padding: 40px;
+  }
+
+  @include mixins.media-below("desktop-normal") {
+    padding: 32px;
+  }
+
+  @include mixins.media-below("desktop-medium") {
+    padding: 32px 28px;
+  }
+
+  @include mixins.media-below("desktop-small") {
+    padding: 24px 28px;
+  }
+
+  @include mixins.media-below("tablet") {
+    padding: 24px;
+  }
+
+  @include mixins.media-below("mobile") {
+    padding: 24px 12px;
+  }
 }

@@ -1,4 +1,7 @@
 @use "./colors";
+@use "./breakpoints";
+
+// COMMON
 
 @mixin figma-smoothing {
   -webkit-font-smoothing: antialiased;
@@ -9,3 +12,117 @@
 @mixin highlight {
   color: colors.$red-primary;
 }
+
+@mixin media-below($breakpoint) {
+  @if map-has-key(breakpoints.$breakpoints, $breakpoint) {
+    @media (max-width: map-get(breakpoints.$breakpoints, $breakpoint)) {
+      @content;
+    }
+  }
+}
+
+// TYPOGRAPHY
+
+@mixin h1 {
+  font:
+    900 100px/88px "Inter",
+    sans-serif;
+
+  @include media-below("tablet") {
+    font-size: 80px;
+    line-height: 66px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 58px;
+    line-height: 48px;
+  }
+}
+
+@mixin h2 {
+  font:
+    700 72px/72px "Inter",
+    sans-serif;
+
+  @include media-below("tablet") {
+    font-size: 52px;
+    line-height: 52px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 38px;
+    line-height: 38px;
+  }
+}
+
+@mixin h3 {
+  font:
+    700 52px/52px "Inter",
+    sans-serif;
+
+  @include media-below("tablet") {
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  @include media-below("mobile") {
+    font-size: 28px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-24-semi-bold {
+  font:
+    600 24px/32px "Inter",
+    sans-serif;
+
+  @include media-below("tablet") {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-24-regular {
+  font:
+    400 24px/32px "Inter",
+    sans-serif;
+
+  @include media-below("tablet") {
+    font-size: 20px;
+    line-height: 28px;
+  }
+}
+
+@mixin text-20 {
+  font:
+    400 20px/28px "Inter",
+    sans-serif;
+
+  @include media-below("tablet") {
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
+
+@mixin text-16-light {
+  font:
+    300 16px/24px "Inter",
+    sans-serif;
+
+  @include media-below("tablet") {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+
+@mixin text-16-italic {
+  font:
+    italic 300 16px/24px "Inter",
+    sans-serif;
+
+  @include media-below("tablet") {
+    font-size: 14px;
+    line-height: 22px;
+  }
+}
+

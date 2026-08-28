@@ -1,5 +1,4 @@
 @use "../common/colors";
-@use "../common/fonts";
 @use "../common/mixins";
 
 .header {
@@ -9,6 +8,22 @@
   overflow: hidden;
   min-height: 980px;
 
+  @include mixins.media-below("desktop-normal") {
+    min-height: 848px;
+  }
+
+  @include mixins.media-below("desktop-medium") {
+    min-height: 808px;
+  }
+
+  @include mixins.media-below("tablet") {
+    min-height: 840px;
+  }
+
+  @include mixins.media-below("mobile") {
+    min-height: 796px;
+  }
+
   &__bg-image {
     position: absolute;
     top: 0;
@@ -17,6 +32,24 @@
     height: auto;
     object-fit: contain;
     pointer-events: none;
+
+    @include mixins.media-below("tablet") {
+      position: static;
+      display: block;
+      width: calc(100% + 48px);
+      max-width: none;
+      height: auto;
+      margin-left: -24px;
+      margin-bottom: -24px;
+    }
+    @include mixins.media-below("mobile") {
+      width: calc(100% + 24px);
+      margin-left: -12px;
+    }
+  }
+
+  &__bg-picture {
+    display: contents;
   }
 
   &__highlight {
@@ -24,9 +57,29 @@
   }
 
   &__tickets-info {
-    font: fonts.$text-16-italic;
     color: colors.$gray-dark;
     margin-bottom: 160px;
+    @include mixins.text-16-italic;
+
+    @include mixins.media-below("desktop-large") {
+      margin-bottom: 164px;
+    }
+
+    @include mixins.media-below("desktop-normal") {
+      margin-bottom: 84px;
+    }
+
+    @include mixins.media-below("desktop-medium") {
+      margin-bottom: 64px;
+    }
+
+    @include mixins.media-below("desktop-small") {
+      margin-bottom: 72px;
+    }
+
+    @include mixins.media-below("tablet") {
+      margin-bottom: 40px;
+    }
   }
 
   &__group {
@@ -34,18 +87,30 @@
     flex-direction: column;
     margin-bottom: 60px;
 
+    @include mixins.media-below("desktop-normal") {
+      margin-bottom: 40px;
+    }
+
+    @include mixins.media-below("desktop-small") {
+      margin-bottom: 32px;
+    }
+
+    @include mixins.media-below("tablet") {
+      margin-bottom: 24px;
+    }
+
     &-name {
-      font: fonts.$h1;
       color: colors.$gray-text;
       margin-bottom: 16px;
       text-transform: uppercase;
       display: flex;
       flex-direction: column;
+      @include mixins.h1;
     }
 
     &-description {
-      font: fonts.$text-24-regular;
       color: colors.$gray-dark;
+      @include mixins.text-24-regular;
     }
   }
 
@@ -56,15 +121,43 @@
     gap: 20px;
     margin-bottom: 60px;
 
+    @include mixins.media-below("desktop-normal") {
+      margin-bottom: 40px;
+    }
+
+    @include mixins.media-below("desktop-small") {
+      margin-bottom: 32px;
+    }
+
+    @include mixins.media-below("tablet") {
+      margin-bottom: 24px;
+    }
+
     &-button {
       padding: 40px;
       background-color: colors.$red-primary;
       color: colors.$white;
       border-radius: 200px;
-      font: fonts.$text-24-semi-bold;
+
       border: none;
       min-width: 272px;
       outline: none;
+      @include mixins.text-24-semi-bold;
+
+      @include mixins.media-below("desktop-normal") {
+        padding: 32px;
+        min-width: 232px;
+      }
+
+      @include mixins.media-below("desktop-small") {
+        padding: 24px;
+        min-width: 212px;
+      }
+
+      @include mixins.media-below("tablet") {
+        padding: 16px;
+        min-width: 180px;
+      }
 
       &:hover {
         background-color: colors.$red-hover;
@@ -74,8 +167,8 @@
   }
 
   &__price {
-    font: fonts.$text-20;
     color: colors.$gray-dark;
+    @include mixins.text-20;
   }
 
   &__info {
@@ -84,6 +177,22 @@
     gap: 40px;
     flex-wrap: wrap;
 
+    @include mixins.media-below("desktop-normal") {
+      flex-direction: column;
+      align-items: start;
+      gap: 32px;
+    }
+
+    @include mixins.media-below("desktop-small") {
+      gap: 24px;
+    }
+
+    @include mixins.media-below("tablet") {
+      flex-direction: row;
+      gap: 16px;
+      margin-bottom: 40px;
+    }
+
     &-item {
       display: flex;
       align-items: center;
@@ -91,10 +200,18 @@
     }
 
     &-text {
-      font: fonts.$text-24-regular;
       color: colors.$gray-dark;
       display: flex;
       flex-direction: column;
+      @include mixins.text-24-regular;
+    }
+
+    &-svg {
+      width: 68px;
+      height: auto;
+      @include mixins.media-below("tablet") {
+        width: 56px;
+      }
     }
   }
 }
